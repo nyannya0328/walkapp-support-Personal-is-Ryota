@@ -1,10 +1,10 @@
-# walkapp-support-Personal-is-Ryota
+<img width="866" height="1078" alt="image" src="https://github.com/user-attachments/assets/5b41d6f0-1f3c-47ed-9428-2161c15ee9c9" /># walkapp-support-Personal-is-Ryota
 てくてくぶらぶら Privacy Policy and Support
 # てくてくぶらぶら プライバシーポリシー
 
 ## 1. アプリについて
 
-WalkAppは、歩行距離と歩数を計測し、歩行記録を保存するための無料アプリです。
+てくてくぶらぶらは、歩行距離と歩数を計測し、歩行記録を保存するための無料アプリです。
 
 ## 2. 取得する情報
 
