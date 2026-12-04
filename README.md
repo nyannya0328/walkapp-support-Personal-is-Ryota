@@ -1,6 +1,6 @@
 # walkapp-support-Personal-is-Ryota
-WalkApp Privacy Policy and Support
-# WalkApp プライバシーポリシー
+てくてくぶらぶら Privacy Policy and Support
+# てくてくぶらぶら プライバシーポリシー
 
 ## 1. アプリについて
 
