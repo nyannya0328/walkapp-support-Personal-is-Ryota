@@ -41,6 +41,6 @@
 
 本アプリに関するお問い合わせは、サポート窓口までお願いいたします。
 
-メールアドレス　thecuba54@gmail.com
+メールアドレス　	ryota.apps.support@gmail.com
 
 制定日：2026年12月3日
